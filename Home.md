@@ -1,1 +1,2 @@
-* [Development Setup](https://github.com/camptocamp/geocat/wiki/Development)
+* [Setup Checklist](https://github.com/camptocamp/geocat/wiki/Setup-Checklist)
+* 
