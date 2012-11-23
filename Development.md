@@ -1,4 +1,4 @@
-### Setup Checklist
+# Setup Checklist
 
 ### Clone geocat
     git clone git@github.com:camptocamp/geocat.git
