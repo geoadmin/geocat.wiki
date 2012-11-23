@@ -26,5 +26,17 @@ Evaluate web/dev-config/log4j-*.properties to see if one satisfies your requirem
 ### Create configuration
 * Create new bin/config-<username>.sh file.  <username> must be the value returned by executing whoami from the commandline
 * Review the defaults variables in the config.sh file and add the values you would like to override in your local environment.
-* Below is a list of the variables at the time of this writing and the default values:
 
+### Build Entire Geocat
+(from root of checkout)
+    mvn clean install
+
+### Perform initial setup
+`bin/clean.sh`
+
+The script can also be used to reset system to a clean state.  This is occasionally required when major pulls from the main repository has been done.
+
+### Run Geocat
+`bin/run.sh`
+
+If all goes well you should be up and running shortly.
