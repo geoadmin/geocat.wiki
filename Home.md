@@ -1,1 +1,1 @@
-Welcome to the geocat wiki!
+* [Development Setup](https://github.com/camptocamp/geocat/wiki/Development)
