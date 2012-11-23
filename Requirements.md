@@ -1,11 +1,10 @@
 ## All Platforms
-Software:
-
 * Postgres (8+)
 * Postgis (1.x or 2.x)
 * Oracle Java (openjdk not recommended but might work now)
 * Maven 3+
 * Git
+* Postgres user www-data with password www-data
 
 
 ## Windows
