@@ -29,6 +29,14 @@ Evaluate web/dev-config/log4j-*.properties to see if one satisfies your requirem
 (from root of checkout)
     mvn clean install
 
+You will see what appear to be errors when the tests in the web module run.  That is fine.  The errors will look like:
+
+    java.io.FileNotFoundException:
+      /Users/jeichar/Projects/geonetwork/geocat_trunk/web/src/main/webapp/WEB-INF/data/config/schema_plugins/iso19139.che/schematron-rules-iso.xsl (No such file or directory)
+javax.xml.transform.TransformerConfigurationException: Failed to compile stylesheet. 1 error detected.
+
+As long as the tests pass then don't worry.
+
 ### Perform initial setup
 `bin/clean.sh`
 
