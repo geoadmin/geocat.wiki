@@ -31,6 +31,8 @@ If a full match cannot be performed then the as much of the xpath as possible is
 * The element that matches the longest part of the xpath will be used in preference to ones that match less of the xpath
 * If multiple elements are matched with the same length of the xpath then the first element will be added to.
 * Matches that match an attribute (and do not match the full xpath) are not considered since they cannot have child elements attached.
+* In cases where there are conditionals in the path the portion of the path up-to and including the conditional MUST exist or no update can take place.
+ * For example.  `(*//gmd:RS_Identifier)[@nilReason = 'withheld'])` must exist because it cannot be used to create new child elements.
 
 If there are no matches, each missing nodes of the xpath are created and the element inserted according to the schema definition.  If the XPath does not match an existing element and a new element is to be created, the xpath is restricted in what it can contain.  Specifically they can not contain any condition blocks (See section on conditional blocks) or any sibling or previous or ancestor declarations.  SOme forbidden elements are:
 
@@ -47,7 +49,6 @@ the attribute (att) of the element (elem) will be set instead of the text of the
 Note: if an attribute is to be updated then the new value must be a string and not xml.
 
 
-
 # Update Value
 
 The update value can be a String or an XML fragment.  
@@ -62,7 +63,3 @@ The rules for updating an element with Xml is as follows:
 * If the xml's root element == 'gn_replace' (a magic tag) then the children of that element will be replace the element selected from the metadata.
 * If the xml's root element == 'gn_add' (a magic tag) then the children of that element will be added to the element selected from the metadata.
 * If the xml's root element != the name (and namespace) of the element selected from the metadata then the xml will replace the children of the element selected from the metadata.
-
-## Conditionals [...] in XPath
-
-Conditionals in the XPath are only permitted
