@@ -56,11 +56,9 @@ The update value can be a String or an XML fragment.
 The rules for updating an element with Xml is as follows:
 
 * If the xml's root element is the same as the element selected by the XPATH then node is replaced with the element. For example:
-       Xpath: gmd:fileIdentifier
-       XML: <gmd:fileIdentifier gco:nilReason='withheld'>
-       Result: the gmd:fileIdentifier element in the metadata will be completely replaced with the new one.  All attributes in the metadata
-               will be lost and replaced with the attributes in the new element.
-             
+    Xpath: gmd:fileIdentifier
+    XML: <gmd:fileIdentifier gco:nilReason='withheld'>
+    Result: the gmd:fileIdentifier element in the metadata will be completely replaced with the new one.  All attributes in the metadata will be lost and replaced with the attributes in the new element.
 * If the xml's root element == 'gn_replace' (a magic tag) then the children of that element will be replace the element selected from the metadata.
 * If the xml's root element == 'gn_add' (a magic tag) then the children of that element will be added to the element selected from the metadata.
 * If the xml's root element != the name (and namespace) of the element selected from the metadata then the xml will replace the children of the element selected from the metadata.
