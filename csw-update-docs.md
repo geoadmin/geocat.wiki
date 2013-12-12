@@ -22,7 +22,7 @@ will NOT select any elements. Instead one must use the xpath:
 
 to select the gmd:fileIdentifier element.
 
-To update the root element of the metadata use the xpath: "" (empty string)
+To update the root element of the metadata use the xpath: `""` (empty string)
 
 If the full xpath matches an existing element, this element is updated. Only the first match is updated if more than one match.
 
