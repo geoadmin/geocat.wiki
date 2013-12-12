@@ -1,4 +1,10 @@
-Update a metadata record for the xpath/value provided. The xpath (in accordance with JDOM x-path) does not start with the root element for example:
+# Summary
+
+Update a metadata record for the xpath/value provided. 
+
+# XPaths
+
+The xpath (in accordance with JDOM x-path) does not start with the root element for example:
 
 Given the metadata:
 
@@ -18,15 +24,19 @@ to select the gmd:fileIdentifier element.
 
 To update the root element of the metadata use the xpath: "" (empty string)
 
-The update value can be a String or an XML fragment.  If the xpath matches an existing element, this element is updated. Only the first match is updated if more than one match.
+If the full xpath matches an existing element, this element is updated. Only the first match is updated if more than one match.
 
-If there are no matches, each missing nodes of the xpath are created and the element inserted according to the schema definition.  If the XPath does not match an existing element and a new element is to be created, the xpath is restricted in what it can contain.  Specifically they can not contain any condition blocks or any sibling or previous or ancestor declarations.  SOme forbidden elements are:
+If a full match cannot be performed then the as much of the xpath as possible is matched from that point new elements are created.  The rules for determining where the new path is created is as follows:
+
+* The element that matches the longest part of the xpath will be used in preference to ones that match less of the xpath
+* If multiple elements are matched with the same length of the xpath then the first element will be added to.
+* Matches that match an attribute (and do not match the full xpath) are not considered since they cannot have child elements attached.
+
+If there are no matches, each missing nodes of the xpath are created and the element inserted according to the schema definition.  If the XPath does not match an existing element and a new element is to be created, the xpath is restricted in what it can contain.  Specifically they can not contain any condition blocks (See section on conditional blocks) or any sibling or previous or ancestor declarations.  SOme forbidden elements are:
 
  * `..`
  * `//`
  * `ancestor::`
-
-
 
 If the end of the xpath is an attribute:
 
@@ -36,6 +46,11 @@ the attribute (att) of the element (elem) will be set instead of the text of the
 
 Note: if an attribute is to be updated then the new value must be a string and not xml.
 
+
+
+# Update Value
+
+The update value can be a String or an XML fragment.  
 The rules for updating an element with Xml is as follows:
 
 * If the xml's root element is the same as the element selected by the XPATH then node is replaced with the element. For example:
@@ -47,3 +62,7 @@ The rules for updating an element with Xml is as follows:
 * If the xml's root element == 'gn_replace' (a magic tag) then the children of that element will be replace the element selected from the metadata.
 * If the xml's root element == 'gn_add' (a magic tag) then the children of that element will be added to the element selected from the metadata.
 * If the xml's root element != the name (and namespace) of the element selected from the metadata then the xml will replace the children of the element selected from the metadata.
+
+## Conditionals [...] in XPath
+
+Conditionals in the XPath are only permitted
