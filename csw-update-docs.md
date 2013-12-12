@@ -33,6 +33,7 @@ If a full match cannot be performed then the as much of the xpath as possible is
 * Matches that match an attribute (and do not match the full xpath) are not considered since they cannot have child elements attached.
 * In cases where there are conditionals in the path the portion of the path up-to and including the conditional MUST exist or no update can take place.
  * For example.  `(*//gmd:RS_Identifier)[@nilReason = 'withheld'])` must exist because it cannot be used to create new child elements.
+* In the case where there are brackets in the xpath (`()`) then that portion of the xpath must match an existing element.
 
 If there are no matches, each missing nodes of the xpath are created and the element inserted according to the schema definition.  If the XPath does not match an existing element and a new element is to be created, the xpath is restricted in what it can contain.  Specifically they can not contain any condition blocks (See section on conditional blocks) or any sibling or previous or ancestor declarations.  SOme forbidden elements are:
 
