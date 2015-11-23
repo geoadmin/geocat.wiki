@@ -2,3 +2,9 @@
 * [Setup Checklist](https://github.com/camptocamp/geocat/wiki/Setup-Checklist)
 * [Eclipse Setup](https://github.com/camptocamp/geocat/wiki/Eclipse-Setup)
 * [Tips](https://github.com/camptocamp/geocat/wiki/Tips)
+
+## Infrastructure
+
+* *dev* : http://tc-geocat.dev.bgdi.ch/geonetwork/
+* *int* : http://tc-geocat.int.bgdi.ch/geonetwork/
+* *prod* : http://tc-geocat-new.prod.bgdi.ch/geonetwork/
