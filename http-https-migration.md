@@ -4,6 +4,7 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * GeoNetwork
 * Geoserver
 * Print
+
 ## Points d'accès
 * Page web: http://www.geocat.ch/geonetwork/srv/eng/catalog.search#/home
 * CSW
@@ -12,7 +13,9 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * Print
 * Geoserver Admin page
 * Geoserver Service page
+
 ## Partenaires
+
 ## Todo
 * geocat-dev: Chercher les tuiles swisstopo wmts en mode https
  * page de recherche
@@ -20,9 +23,11 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
  * formater Print
 * geocat-dev: chercher les images WMS en https
 * 
+
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
 * Validité du certifcat, fonctionne avec les systèmes back-office qui se connectent à geocat
+
 ## Plan de migration
 
 # Questions
