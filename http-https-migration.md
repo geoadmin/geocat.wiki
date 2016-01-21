@@ -22,7 +22,8 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
  * page display
  * formater Print
 * geocat-dev: chercher les images WMS en https
-* geocat-dev: chaner les liens en dur http vers geocat.ch (CMS) dans le header (http://www.geocat.ch/geonetwork/images/geocatII-web.jpg)
+* geocat-dev: chaner les liens en dur http vers geocat.ch (CMS) dans le header
+* geocat-dev: changer l'url pour le logo (http://www.geocat.ch/geonetwork/images/geocatII-web.jpg)
 
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
