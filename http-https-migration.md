@@ -46,3 +46,4 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * Quid liens encodés en http dans les pages?
 * Est-ce que geocat supporte un autre nom de domaine que geocat.ch
 * Est-ce que les agents partenaires supporte une redirection 301 vers https?
+* Faire un point unique d'entrée pour l'authenfication pour l'interface web et les services?
