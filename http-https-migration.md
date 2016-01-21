@@ -28,6 +28,7 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
 * Validité du certifcat, fonctionne avec les systèmes back-office qui se connectent à geocat
+* liens https dans les templates des feuilles de style des partenaires
 
 ## Plan de migration
 
