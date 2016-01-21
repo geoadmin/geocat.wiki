@@ -1,5 +1,9 @@
 # Migration geocat.ch à https
 Une page https ne peut pas chercher des composants sur des urls non sécurisées en https avec un certificat valide et reconnu par l'agent.
+
+* Ad interim: toute requêtes http reçoit un code d'erreur 301 et est redirigé vers la version https.
+* A terme: n'accepter que des connexions https. http, il y a toujours le risque que l'utilisazeur envoi ses créditentials en clair (notamment dans le cas du client lourd)
+ 
 ## Vue système et composants
 * GeoNetwork
 * Geoserver
@@ -7,7 +11,7 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 
 ## Points d'accès
 * Page web: http://www.geocat.ch/geonetwork/srv/eng/catalog.search#/home
-* CSW
+* CSW (Basic Auth?)
 * CGP
 * WebDAV
 * Print
@@ -26,6 +30,7 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * geocat-dev: changer l'url pour le logo (http://www.geocat.ch/geonetwork/images/geocatII-web.jpg)
 * /!\ Changer le contenu des MD pour les imagettes. S'assurer que les urls sources sont en https et que le service https répons. Par exemple (http://www.geocat.ch/geonetwork/srv/fre/md.viewer#/full_view/2987a492-a097-46f3-b162-abc1b3115f85): http://www.swisstopo.admin.ch/internet/swisstopo/de/home/products/maps/national/25.parsys.24489.Image.jpeg
 * Changer tous les rewrite
+* /!\ changer le contenu des MD pour tous les liens http://geocat
 
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
@@ -40,3 +45,4 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * Quid interfaçage via les formateurs dans les sites partenaires?
 * Quid liens encodés en http dans les pages?
 * Est-ce que geocat supporte un autre nom de domaine que geocat.ch
+* Est-ce que les agents partenaires supporte une redirection 301 vers https?
