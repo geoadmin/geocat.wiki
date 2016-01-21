@@ -24,12 +24,13 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * geocat-dev: chercher les images WMS en https
 * ??? geocat-dev: changer les liens en dur http vers geocat.ch (CMS) dans le header. Le site CMS ne fonctionne pas en HTTPS.
 * geocat-dev: changer l'url pour le logo (http://www.geocat.ch/geonetwork/images/geocatII-web.jpg)
-* Changer le contenu des MD pour les imagettes. S'assurer que les urls sources sont en https et que le service https répons. Par exemple (http://www.geocat.ch/geonetwork/srv/fre/md.viewer#/full_view/2987a492-a097-46f3-b162-abc1b3115f85): http://www.swisstopo.admin.ch/internet/swisstopo/de/home/products/maps/national/25.parsys.24489.Image.jpeg
+* /!\ Changer le contenu des MD pour les imagettes. S'assurer que les urls sources sont en https et que le service https répons. Par exemple (http://www.geocat.ch/geonetwork/srv/fre/md.viewer#/full_view/2987a492-a097-46f3-b162-abc1b3115f85): http://www.swisstopo.admin.ch/internet/swisstopo/de/home/products/maps/national/25.parsys.24489.Image.jpeg
 
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
 * Validité du certifcat, fonctionne avec les systèmes back-office qui se connectent à geocat
 * liens https dans les templates des feuilles de style des partenaires
+* scanner avec un webcrawler toutes les MD pour s'assurer qu'il n'y a pas de source http
 
 ## Plan de migration
 
