@@ -31,6 +31,7 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * /!\ Changer le contenu des MD pour les imagettes. S'assurer que les urls sources sont en https et que le service https répons. Par exemple (http://www.geocat.ch/geonetwork/srv/fre/md.viewer#/full_view/2987a492-a097-46f3-b162-abc1b3115f85): http://www.swisstopo.admin.ch/internet/swisstopo/de/home/products/maps/national/25.parsys.24489.Image.jpeg
 * Changer tous les rewrite
 * /!\ changer le contenu des MD pour tous les liens http://geocat
+* geocat en tant que client CSW https
 
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
