@@ -1,5 +1,30 @@
 # Migration geocat.ch à https
+Une page https ne peut pas chercher des composants sur des urls non sécurisées en https avec un certificat valide et reconnu par l'agent.
 ## Vue système et composants
-## Points d'accès et partenaires
+* GeoNetwork
+* Geoserver
+* Print
+## Points d'accès
+* Page web: http://www.geocat.ch/geonetwork/srv/eng/catalog.search#/home
+* CSW
+* CGP
+* WebDAV
+* Print
+* Geoserver Admin page
+* Geoserver Service page
+## Partenaires
+## Todo
+* geocat-dev: Chercher les tuiles swisstopo wmts en mode https
+ * page de recherche
+ * page display
+ * formater Print
+* geocat-dev: chercher les images WMS en https
+* 
 ## Testing
+* Validité du certificat, fonctionne avec les différents navigateurs cibles
+* Validité du certifcat, fonctionne avec les systèmes back-office qui se connectent à geocat
 ## Plan de migration
+
+# Questions
+* Quid interfaçage via les formateurs dans les sites partenaires?
+* Quid liens encodés en http dans les pages?
