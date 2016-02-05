@@ -9,7 +9,9 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 * Geoserver
 * Print
 
-## Points d'accès
+## Points d'accès internes
+
+## Points d'accès externes
 * Page web: http://www.geocat.ch/geonetwork/srv/eng/catalog.search#/home
 * CSW (Basic Auth?)
 * CGP
