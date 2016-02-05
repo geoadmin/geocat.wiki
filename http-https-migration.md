@@ -3,7 +3,9 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 
 * Ad interim: toute requêtes http reçoit un code d'erreur 301 et est redirigé vers la version https.
 * A terme: n'accepter que des connexions https. http, il y a toujours le risque que l'utilisazeur envoi ses créditentials en clair (notamment dans le cas du client lourd)
- 
+
+## Serveurs
+https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home 
 ## Vue système et composants
 * GeoNetwork
 * Geoserver
