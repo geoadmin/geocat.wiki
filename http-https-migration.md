@@ -33,6 +33,7 @@ https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 * /!\ Changer le contenu des MD pour les imagettes. S'assurer que les urls sources sont en https et que le service https répons. Par exemple (http://www.geocat.ch/geonetwork/srv/fre/md.viewer#/full_view/2987a492-a097-46f3-b162-abc1b3115f85): http://www.swisstopo.admin.ch/internet/swisstopo/de/home/products/maps/national/25.parsys.24489.Image.jpeg
 * Changer tous les rewrite
 * /!\ changer le contenu des MD pour tous les sources http://geocat
+* /!\ changer le contenu des feuilles de styles formaters des partenaires pour toutes les sources HTTP
 
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
