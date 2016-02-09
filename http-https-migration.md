@@ -28,7 +28,7 @@ https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 Contenu externe en http:
 
 * Logo du MD
-
+* WMS Metadonné
 
 ## Partenaires
 
