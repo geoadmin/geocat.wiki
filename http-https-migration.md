@@ -25,6 +25,11 @@ https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 * Geoserver Admin page
 * Geoserver Service page
 
+Contenu externe en http:
+
+* Logo du MD
+
+
 ## Partenaires
 
 * Webservices Read-Write (machine à machine)
