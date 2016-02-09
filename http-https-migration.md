@@ -70,7 +70,10 @@ Contenu externe en http:
 * Quid interfaçage via les formateurs dans les sites partenaires?
 * Quid liens encodés en http dans les pages?
 * Est-ce que geocat supporte un autre nom de domaine que geocat.ch
+ * Non seulement un host est configurable dans GeoCat.
 * Est-ce que les agents partenaires supporte une redirection 301 vers https?
+ * agents partenaires = QGIS, etc. GeoNetwork ailleurs.
+ * URL que les agents partenaires utilisent
 * Faire un point unique d'entrée pour l'authenfication pour l'interface web et les services?
 
 * Seul la page de login en https ?
