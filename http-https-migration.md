@@ -7,6 +7,7 @@ Une page https ne peut pas chercher des composants sur des urls non sécurisées
 ## Serveurs
 https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home 
 ## Vue système et composants
+* GeoCat
 * GeoNetwork
 * Geoserver
 * Print
