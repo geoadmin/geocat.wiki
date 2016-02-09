@@ -13,7 +13,7 @@ https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 * GeoNetwork
 * Geoserver
 * Print
-* Documentation (?)
+* externe: page internet Documentation (?)
 
 ## Points d'accès internes
 
