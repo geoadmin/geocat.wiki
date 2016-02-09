@@ -49,6 +49,7 @@ Contenu externe en http:
 * Changer le contenu des MD:
  * avec un batch qui est declanché manuellement
  * règles de validations ?
+* Client lourds: QGIS, etc. -> adaptable? est-ce qu'ils comprennent la redirection? -> probablement pas. Est-ce qu'il y a du BasicAuth dans GeoCat?
 
 
 ## Testing
