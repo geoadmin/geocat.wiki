@@ -46,6 +46,10 @@ Contenu externe en http:
 * Changer tous les rewrite
 * /!\ changer le contenu des MD pour tous les sources http://geocat
 * /!\ changer le contenu des feuilles de styles formaters des partenaires pour toutes les sources HTTP
+* Changer le contenu des MD:
+ * avec un batch qui est declanché manuellement
+ * règles de validations ?
+
 
 ## Testing
 * Validité du certificat, fonctionne avec les différents navigateurs cibles
