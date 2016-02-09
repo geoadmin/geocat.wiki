@@ -20,6 +20,8 @@ https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 * Print
 * Liens externes du bandeau: page internet avec Documentation etc.
 
+Analyse possible par les logs https://logs.bgdi.ch/kibana/#/dashboard/file/logstash.json
+
 ## Points d'accès internes
 
 ## Points d'accès externes
