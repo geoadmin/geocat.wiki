@@ -59,7 +59,7 @@ Contenu externe en http:
 # Alternatives:
 
 * Login https (pas besoin d'un iframe)
-
+* Sites externe intégré : probablement que par iframe
 
 # Questions
 * Quid interfaçage via les formateurs dans les sites partenaires?
