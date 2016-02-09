@@ -75,6 +75,7 @@ Contenu externe en http:
  * agents partenaires = QGIS, etc. GeoNetwork ailleurs.
  * URL que les agents partenaires utilisent
 * Faire un point unique d'entrée pour l'authenfication pour l'interface web et les services?
+ * précisions nécessaires
 
 * Seul la page de login en https ?
 * Page de MD avec feuille de style externes en HTTPS optionel?
