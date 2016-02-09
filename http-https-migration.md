@@ -25,6 +25,8 @@ https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 
 ## Partenaires
 
+* Webservices Read-Write (machine à machine)
+
 ## Todo
 * geocat-dev: Chercher les tuiles swisstopo wmts en mode https
  * page de recherche
