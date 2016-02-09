@@ -1,4 +1,9 @@
 # Migration geocat.ch à https
+
+:ok: = ne bloque pas
+:exclamation: = bloquant
+:question: = question / besoin de plus d'info
+
 Une page https ne peut pas chercher des composants sur des urls non sécurisées en https avec un certificat valide et reconnu par l'agent.
 
 * For testing: Allow both, https and http
