@@ -56,6 +56,11 @@ Contenu externe en http:
 ## Plan de migration
 * Période de test pour les partenaires en https via un domaine dédié du genre https://ssl.geocat.ch
 
+# Alternatives:
+
+* Login https (pas besoin d'un iframe)
+
+
 # Questions
 * Quid interfaçage via les formateurs dans les sites partenaires?
 * Quid liens encodés en http dans les pages?
