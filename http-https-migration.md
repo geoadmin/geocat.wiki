@@ -18,7 +18,6 @@ https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 * GeoNetwork
 * Geoserver
 * Print
-* Liens externes du bandeau: page internet avec Documentation etc.
 
 Analyse possible par les logs https://logs.bgdi.ch/kibana/#/dashboard/file/logstash.json
 
