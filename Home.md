@@ -8,3 +8,7 @@
 * *dev* : http://tc-geocat.dev.bgdi.ch/geonetwork/
 * *int* : http://tc-geocat.int.bgdi.ch/geonetwork/
 * *prod* : http://tc-geocat-new.prod.bgdi.ch/geonetwork/
+
+## Stats
+
+* Kibana: https://logs.bgdi.ch/kibana/#/dashboard/file/logstash.json
