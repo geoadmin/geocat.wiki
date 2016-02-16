@@ -1,27 +1,27 @@
 # Migration geocat.ch à https
 
-:ok: = ne bloque pas
-:exclamation: = bloquant
+Légende: 
+:ok: = ne bloque pas,
+:exclamation: = bloquant, 
 :question: = question / besoin de plus d'info
 
-Une page https ne peut pas chercher des composants sur des urls non sécurisées en https avec un certificat valide et reconnu par l'agent.
+Paradigme fondamental, que cela soit pour le site https geocat.ch ou le site https d'un partenaire intégrant dans sa page une page geocat (iframe, par ex.): **Une page https ne peut que chercher des composants sur des urls sécurisées en https pour lesquelles un certificat valide et reconnu par l'agent existe.**
 
-* For testing: Allow both, https and http
- * sysadmin work
-* Ad interim: toute requêtes http reçoit un code d'erreur 301 et est redirigé vers la version https.
-* A terme: n'accepter que des connexions https. http, il y a toujours le risque que l'utilisateur envoi ses créditentials en clair (notamment dans le cas du client lourd)
+#Système
 
 ## Serveurs
-https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home 
+Serveur de test avec certificat ssl: https://tc-geocat.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home 
+
 ## Vue système et composants
 * GeoCat
 * GeoNetwork
 * Geoserver
 * Print
 
-Analyse possible par les logs https://logs.bgdi.ch/kibana/#/dashboard/file/logstash.json
+Analyse possible par les logs pour identifier d'autres composants: https://logs.bgdi.ch/kibana/#/dashboard/file/logstash.json
 
 ## Points d'accès internes
+S'assurer que les composants faisant partie du système geocat.ch s'échange des données/informations par webservices sécurisé.
 
 ## Points d'accès externes
 * Page web: http://www.geocat.ch/geonetwork/srv/eng/catalog.search#/home
@@ -31,19 +31,27 @@ Analyse possible par les logs https://logs.bgdi.ch/kibana/#/dashboard/file/logst
 * Geoserver Admin page
 * Geoserver Service page
 
-Contenu externe en http:
-
-* :exclamation: Logo du MD => Problème si le logo n'est pas disponible ne HTTPS !
-* :exclamation: WMS Metadonné => Problème si le WMS n'est pas disponible ne HTTPS !
-* :ok: Liens externes (ouverture dans une nouvelle page)
-
 ## Partenaires
-
 * Webservices Read-Write (machine à machine)
  * :question: quels URL's sont utilisé ? Exclure du rewrite automatique ?
+ * Est-ce que les backends des partenaires sont capable d'interagir avec les webservices de geocat en https?
 * Intégration des MD dans des pages externes (avec feuilles des styles externes)
  * intégration par iFrame? -> :ok:
  * intégration différente: besoin d'information comme elles sont intégrées. -> :question:
+
+#Contenu
+Le point principal à traiter est le contenu de geocat.ch. Les MD de swisstopo et des partenaires contiennent des liens vers des ressources HTTP qui servent à afficher correctement la MD ou le webservice cartographique dans la carte du catalogue de MD
+
+Quelques point de contenu externe posant problème en http:
+
+* :ok: geocat-dev: changer l'url pour le logo (http://www.geocat.ch/geonetwork/images/geocatII-web.jpg)
+* :exclamation: Imagette de la MD => Problème si le logo n'est pas disponible ne HTTPS !
+  * Ex: http://www.geocat.ch/geonetwork/srv/fre/md.viewer#/full_view/2987a492-a097-46f3-b162-abc1b3115f85 inclu cette imagette qui n'est pas disponible en https http://www.swisstopo.admin.ch/internet/swisstopo/de/home/products/maps/national/25.parsys.24489.Image.jpeg
+* :exclamation: WMS Metadonné => Problème si le WMS n'est pas disponible ne HTTPS !
+
+* :exclamation: Feuilles de styles gérées par les partenaires et chargées dans geocat.ch intégrant des ressources non https.
+* :ok: Liens externes (ouverture dans une nouvelle page)
+
 
 ## Todo
 * :ok: geocat-dev: Chercher les tuiles swisstopo wmts en mode https
@@ -51,9 +59,8 @@ Contenu externe en http:
  * page display
  * formater Print
 * :ok: geocat-dev: chercher les images WMS en https (Serveur WMS interne et Serveurs WMS externes référencés dans les MD)
-* :ok: geocat-dev: changer l'url pour le logo (http://www.geocat.ch/geonetwork/images/geocatII-web.jpg)
- * probablement déjà fait automatiquement lors du redirect sysadmin.
-* :exclamation: Changer le contenu des MD pour les imagettes. S'assurer que les urls sources sont en https et que le service https répons. Par exemple (http://www.geocat.ch/geonetwork/srv/fre/md.viewer#/full_view/2987a492-a097-46f3-b162-abc1b3115f85): http://www.swisstopo.admin.ch/internet/swisstopo/de/home/products/maps/national/25.parsys.24489.Image.jpeg
+
+* :exclamation: Changer le contenu des MD pour les imagettes. S'assurer que les urls sources sont en https et que le service https répons. Par exemple (
 * :ok: Changer tous les rewrite
 * :ok: /!\ changer le contenu des MD pour tous les sources http://geocat
  * :exclamation: peut-être faisable mais le contenu des autres MD n'est pas changeable :exclamation:
