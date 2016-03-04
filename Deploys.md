@@ -41,6 +41,9 @@ Suite à la mise en production, le second mode de fonctionnement a été abandon
 
 Les 3 derniers serveurs ne sont accessibles que via le premier (penser à bien forwarder son agent avec -A ou avoir une configuration SSH adéquate). L'agent sera dans tous les cas nécessaire pour lancer les scripts de déploiement sur le serveur de test.
 
+test et intégration intègrent une base postgresql en local ; pour la production, la base est déportée sur un autre serveur (10.220.5.10) accessible via l'utilisateur `admin`.
+
+
 ## Scripts
 
 Tous les scripts laissés par Jesse se trouvent sur le serveur de test dans le répertoire:
