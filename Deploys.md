@@ -27,8 +27,8 @@ Avant son départ, Jesse avait rédigé des procédures de déploiement sous for
 
 A noter que ces scripts devaient addresser deux uses-cases:
 
-Mise en production du code (webapp uniquement)
-Chargement initial d’une base de données (ancienne ou nouvelle version du schéma) + données (datadir geonetwork)
+- Mise en production du code (webapp uniquement)
+- Chargement initial d’une base de données (ancienne ou nouvelle version du schéma) + données (datadir geonetwork)
 
 Suite à la mise en production, le second mode de fonctionnement a été abandonné (pour éviter toute perte évidente de données dû à un potentiel rechargement inopportun de la base).
 
@@ -39,13 +39,15 @@ Suite à la mise en production, le second mode de fonctionnement a été abandon
 - 10.220.4.214 (serveur d’intégration)
 - 10.220.5.105 (production)
 
-Les 3 derniers serveurs ne sont accessibles que via le premier (penser à bien forwarder son agent avec -A ou avoir une configuration SSH adéquate).
+Les 3 derniers serveurs ne sont accessibles que via le premier (penser à bien forwarder son agent avec -A ou avoir une configuration SSH adéquate). L'agent sera dans tous les cas nécessaire pour lancer les scripts de déploiement sur le serveur de test.
 
 ## Scripts
 
 Tous les scripts laissés par Jesse se trouvent sur le serveur de test dans le répertoire:
 
+```
 /var/www/vhosts/tc-geocat/private/geocat.ch.deploy
+```
 
 Si on s’attarde un répertoire plus haut dans l’arborescence:
 
