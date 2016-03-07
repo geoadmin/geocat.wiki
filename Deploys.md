@@ -21,7 +21,7 @@ Lancer le script nécessaire au déploiement sur l’environnement souhaité:
 ./deploy.to.localhost.sh
 ```
 
-pour dev par exemple.
+pour dev par exemple. Pour int, lancer `./deploy.to.integration.sh` sur dev.
 
 ## Explications
 
