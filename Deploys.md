@@ -23,8 +23,6 @@ Lancer le script nécessaire au déploiement sur l’environnement souhaité:
 
 pour dev par exemple.
 
-(Procédure non testée pour le moment en dehors de mon utilisateur)
-
 ## Explications
 
 Cette page documente le travail laissé par Jesse pour le déploiement sur GeoCat. Son travail fait l'objet d'un dépot spécifique disponible (en privé, car contenant des informations sensibles comme des mots de passes) ici: https://github.com/camptocamp/geocat_deploy.
