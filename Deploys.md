@@ -5,10 +5,8 @@
 Pour un "nouvel arrivant", déployer geocat reviendrait en théorie à:
 
 ```
-git clone --recursive git@github.com:camptocamp/geocat.git /var/www/vhosts/tc-geocat/private/geocat.ch.$USER
 cd /var/www/vhosts/tc-geocat/private
-rm -f geocat.ch
-ln -s geocat.ch.$USER geocat.ch
+git clone --recursive git@github.com:camptocamp/geocat.git geocat.ch.$USER
 cd geocat.ch.$USER
 git submodule init
 git submodule update --init --recursive
@@ -19,6 +17,7 @@ Editer `geocat.ch.deploy/core.deploy.sh` et changer le `REPO_DIR` pour pointer s
 
 Lancer le script nécessaire au déploiement sur l’environnement souhaité:
 ```
+cd geocat.ch.deploy
 ./deploy.to.localhost.sh
 ```
 
