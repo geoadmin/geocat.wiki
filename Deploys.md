@@ -6,6 +6,7 @@ Pour un "nouvel arrivant", déployer geocat reviendrait en théorie à:
 
 ```
 git clone --recursive git@github.com:camptocamp/geocat.git /var/www/vhosts/tc-geocat/private/geocat.ch.$USER
+cd /var/www/vhosts/tc-geocat/private
 rm -f geocat.ch
 ln -s geocat.ch.$USER geocat.ch
 cd geocat.ch.$USER
