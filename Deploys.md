@@ -13,8 +13,6 @@ git submodule update --init --recursive
 cd ..
 ```
 
-Editer `geocat.ch.deploy/core.deploy.sh` et changer le `REPO_DIR` pour pointer sur le répertoire précédemment créé (ligne 24).
-
 Lancer le script nécessaire au déploiement sur l’environnement souhaité:
 ```
 cd geocat.ch.deploy
