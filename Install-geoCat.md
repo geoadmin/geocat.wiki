@@ -9,7 +9,7 @@ Par défaut, `geocat2_trunk` avec owner `www-data`.
 
 ##Run
 ```
-cd config
+cd bin
 cp config_fgravin.sh config_{yourlogin}.sh
 ./startup.sh
 ```
