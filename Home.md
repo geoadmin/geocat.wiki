@@ -5,7 +5,7 @@
 
 ## Infrastructure
 
-* *dev* : http://tc-geocat.dev.bgdi.ch/geonetwork/
+* *dev* : https://tc-geocat.dev.bgdi.ch/geonetwork/
 * *int* : http://tc-geocat.int.bgdi.ch/geonetwork/
 * *prod* : http://tc-geocat-new.prod.bgdi.ch/geonetwork/
 
