@@ -2,3 +2,11 @@ In case of problem with the prod, we restart tomcat. Before restarting the tomca
 ```
 sudo -u tomcat jstack `pidof java` > stack.txt
 ```
+
+On the production DB, run those queries:
+```sql
+SELECT a.procpid, a.client_addr, a.backend_start, a.xact_start, a.query_start, a.query_start, a.waiting, a.current_query, l.*
+FROM pg_stat_activity a
+LEFT JOIN pg_locks l ON a.procpid=l.pid
+WHERE a.current_query <> '<IDLE>' and a.usename='www-data';
+```
