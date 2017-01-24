@@ -37,7 +37,7 @@ Suite à la mise en production, le second mode de fonctionnement a été abandon
 ## Serveurs
 
 - ssh0a.prod.bgdi.ch
-- 10.220.4.102 (serveur de test)
+- 10.220.4.5 (serveur de dev)
 - 10.220.4.214 (serveur d’intégration)
 - 10.220.5.105 (production)
 
