@@ -6,5 +6,5 @@
 
 MGDI server is `l0t7511a.lt.admin.ch`
 
-You ssh `ssh 127.0.0.25 -p 2022 -L8181:127.0.0.1:8700`
+You ssh `ssh 127.0.0.2x -p 2022 -L8181:127.0.0.1:8700`
 Tomcat runs on `8700` port.
