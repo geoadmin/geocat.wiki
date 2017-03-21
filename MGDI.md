@@ -22,4 +22,19 @@ And edit web/src/main/webapp/WEB-INF/config-spring-geocat.xml change projection 
 * gn:non_validated
 
 Finally, change Region Map API in geocat settings.
+
+En cas d'erreur : ERROR: type modifier is not allowed for type "geometry"
+
+```sql
+ALTER TABLE xlinks DROP CONSTRAINT enforce_srid_the_geom;
+UPDATE xlinks SET the_geom = ST_Transform(the_geom, 4326);
+ALTER TABLE xlinks
+  ADD CONSTRAINT enforce_srid_the_geom CHECK (srid(the_geom) = 4326);
+
+ALTER TABLE non_validated DROP CONSTRAINT enforce_srid_the_geom;
+UPDATE non_validated SET the_geom = ST_Transform(the_geom, 4326);
+ALTER TABLE non_validated
+  ADD CONSTRAINT enforce_srid_the_geom CHECK (srid(the_geom) = 4326);
 ```
+
+Dans le cas d'une base de données en postgis 1.5, il faut modifier la table geometry_columns
