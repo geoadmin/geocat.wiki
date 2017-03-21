@@ -16,12 +16,20 @@ ALTER TABLE public.xlinks ALTER COLUMN the_geom TYPE geometry(MultiPolygon, 4326
 ALTER TABLE public.non_validated ALTER COLUMN the_geom TYPE geometry(MultiPolygon, 4326) USING ST_Transform(the_geom, 4326);
 ```
 
-And edit web/src/main/webapp/WEB-INF/config-spring-geocat.xml change projection of following beans :
+And edit or create default_projection.properties in datadir with following content : 
 
-* gn:xlinks
-* gn:non_validated
+```
+default_projection=EPSG:4326
+```
 
-Finally, change Region Map API in geocat settings.
+Finally, change Region Map API in geocat settings to : 
+
+* http://129.206.228.72/cached/osm?LAYERS=osm_auto%3Aall&SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.0&STYLES=default&SRS={srs}&BBOX={minx},{miny},{maxx},{maxy}&WIDTH={width}&HEIGHT={height}&FORMAT=image/png
+* EPSG:4326
+* 500
+* 500
+
+and activate "Enable XLink resolution" in settings.
 
 En cas d'erreur : ERROR: type modifier is not allowed for type "geometry"
 
