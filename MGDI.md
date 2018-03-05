@@ -1,3 +1,5 @@
+(cf. swisstopo documentation, everything should be in `Paulo.Amado@swisstopo.ch` mail).
+
 * Contact swiss topo to have access.
 * Get Simon AppGate docker image (https://github.com/geoadmin/docker-appgate)
 * Launch `appgate.sh`
@@ -12,7 +14,6 @@
         * pass: ...
 * Double-click on the bgdi icon
 * Connection/Preferences, check "show access details tab"
-(cf. swisstopo documentation, everything should be in `Paulo.Amado@swisstopo.ch` mail).
 
 MGDI server is `l0t7511a.lt.admin.ch`
 
