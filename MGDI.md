@@ -1,7 +1,7 @@
 (cf. swisstopo documentation, everything should be in `Paulo.Amado@swisstopo.ch` mail).
 
 * Contact swiss topo to have access.
-* Get Simon AppGate docker image (https://github.com/geoadmin/docker-appgate)
+* Get Simon and Cédric's AppGate docker image (https://github.com/geoadmin/docker-appgate)
 * Launch `appgate.sh`
 * Server: appg.admin.ch
     * first connection with:
