@@ -16,8 +16,10 @@
 * Connection/Preferences, check "show access details tab"
 
 old (2016?) MGDI server is `l0t7511a.lt.admin.ch`
+NB: package deploy-0.3 was installed on wheezy
 
 new (2018) MGDI server is `L0T7512A.lt.admin.ch`
+NB: package deploy-0.4 is installed on stretch
 
 You ssh `ssh 127.0.0.2x -p 2022 -L8700:127.0.0.1:8700`
 Tomcat runs on `8700` port.
