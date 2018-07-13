@@ -15,7 +15,9 @@
 * Double-click on the bgdi icon
 * Connection/Preferences, check "show access details tab"
 
-MGDI server is `l0t7511a.lt.admin.ch`
+old (2016?) MGDI server is `l0t7511a.lt.admin.ch`
+
+new (2018) MGDI server is `L0T7512A.lt.admin.ch`
 
 You ssh `ssh 127.0.0.2x -p 2022 -L8700:127.0.0.1:8700`
 Tomcat runs on `8700` port.
