@@ -20,7 +20,7 @@ Old instnace and new instances:
 * old (2016?) MGDI server is `l0t7511a.lt.admin.ch`, on wheezy
   * package deploy version: 0.3
 
-* new (2018) MGDI server is `L0T7512A.lt.admin.ch`, on stretch
+* new (2018) MGDI server is `geocat_lt_admin_ch_22`, on stretch
   * package deploy version: 0.4
 
 You ssh `ssh 127.0.0.2x -p 2022 -L8700:127.0.0.1:8700`
