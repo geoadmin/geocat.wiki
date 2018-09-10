@@ -8,3 +8,7 @@
 | Olivier Guyot | Camptocamp | 1 | 1 | 1 | 1 | 1 |
 | Frédéric Jacon | Camptocamp | 1 | 1 | 1 | 1 | 1 |
 | Florent Gravin | Camptocamp | 1 | 1 | 1 | 1 |  |
+
+Deployments should only be made on Tuesday evening (5pm) or Wednesday evening.
+
+MGDI deployments are made on the first BGDI deployment of the month. The MGDI branch should be rebased on BGDI before the deploy.
