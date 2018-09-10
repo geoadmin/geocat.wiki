@@ -1,4 +1,4 @@
-| Name | Organization | Monday | Tuesday | Wednesday | Thursday | Friday | Notes |
+| Name | Organization | Mon | Tue | Wed | Thu | Fri | Notes |
 |------|--------------|--------|---------|-----------|----------|--------|-------|
 | Raphaelle Arnaud | Swisstopo | 1 | 1 | | 1 | |
 | Michel Quinquis | Swisstopo | 1 | 1 | 1 | 1/2 | | one every other thursday |
