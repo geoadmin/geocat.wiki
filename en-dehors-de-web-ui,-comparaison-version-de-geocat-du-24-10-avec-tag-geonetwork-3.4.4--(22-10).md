@@ -94,7 +94,7 @@ pr20. dac4d17c0f140ee0d01df60f8c5d6e94bf4f2dec, have to attach filter to service
 
 Pour info:
 
- <!--Geocat specific services-->
+Geocat specific services
     <service name="unpublish.invalid.metadata">
       <class name=".kernel.unpublish.UnpublishInvalidMetadataJobService" />
     </service>
@@ -136,5 +136,5 @@ Pour info:
       </output>
     </service>
 
-<!--End geocat-->
+End geocat
 
