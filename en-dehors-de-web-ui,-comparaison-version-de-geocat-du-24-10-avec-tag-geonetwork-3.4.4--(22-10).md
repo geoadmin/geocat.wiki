@@ -2,7 +2,7 @@ Manquants dans geocat (dont pas encore reportés):
 
 md1. Nouveau système de gestion de versions / refactor autour de système de gestion versions -> certains schemas peuvent imposer une version de geonetwork minimale à leur utilisation -> pas impactant
 
-md2. Langue de la gui exprimée sur deux caractères -> https://github.com/geonetwork/core-geonetwork/commit/4b1cfae728780ad5dbf8b9dd48a19f4389a32e47, probablement impactant
+md2. Langue de la gui exprimée sur deux caractères -> 4b1cfae728780ad5dbf8b9dd48a19f4389a32e47, probablement impactant
 
 md3. Workaround pour permettre l'accès à des pages aux crawlers, (#2873), peut-être impactant car peut-être en lien avec pr1.
 
