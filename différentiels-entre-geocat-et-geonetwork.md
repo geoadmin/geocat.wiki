@@ -1,3 +1,5 @@
+en dehors de web ui, comparaison version de geocat du 24 10 avec tag geonetwork 3.4.4  (22 10).
+
 Manquants dans geocat (dont pas encore reportés):
 
 md1. Nouveau système de gestion de versions / refactor autour de système de gestion versions -> certains schemas peuvent imposer une version de geonetwork minimale à leur utilisation -> pas impactant
