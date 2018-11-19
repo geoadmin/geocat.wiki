@@ -59,8 +59,6 @@ pr3. sytème de gestion des xlinks geocat
 
 pr3.1 dont mots clés ? 7d1a5b08a23e398c4df85b18905f54866d9ed4d0
 
-pr4. 6ed5b9adca450779b892aeb36d4024147d56ad2c, tentatives de debug lors de recherche de deadlock, à démonter !
-
 pr5. 8a82e08b20b2c1ccce4e9ee0469056f1fea31361, c'est rustique, je suis probablement le seul à l'utiliser, "raw query xml" dans les batchs quand admin mais ca peut permettre de requéter l'index.
 
 pr6. 0820c64903428afa1836e3e2873cc5848d296671, logo pour les pdfs.
