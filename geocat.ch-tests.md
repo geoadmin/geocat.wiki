@@ -11,10 +11,10 @@
 | EN COURS | 2   | Mettre les logos en face des catalogues dans la liste accessible depuis la recherche. La majorité des logos ne sont pas les bons ... egs, remarque en interne pour le team geocat: Est-ce qu'il est vraiment necessaire qu'on a une vingtaine de logos "suisse", un pour chaque Bundesamt. Est-ce qu'on ne pourrait pas utiliser le même logo pour tous les Bundesämter?   | Hut: Easy enough for us to do (I replaced most of them)   |
 | OPEN   | 2   | Lors de l'affichage des MD sur plusieurs pages, il serait utile que l'on puisse passer aux pages suivantes sans avoir à remonter en haut de page (quel que soit le mode d'affichage [grid ou liste]).   | Content Cell   |
 | OPEN   | 2   | Sur la page d’accueil, sous « Nouveautés » et « Les plus vues » il n’y a aucune information qui apparaissent. IMAGE?  | Seems to be dependent on the MDs (often with no snapshots…) Maybe it would be better to have the basic list view as a default here? IMAGE?   |
-| OPEN   | 2   | Content Cell   | Content Cell   |
-| OPEN   | 2   | Content Cell   | Content Cell   |
-| OPEN   | 2   | Content Cell   | Content Cell   |
-| OPEN   | 2   | Content Cell   | Content Cell   |
+| EN COURS | 2   | Les imagettes ne s’affichent toujours pas après une recherche.   | I believe it is ok where imagettes have been use IMAGE?   |
+| OPEN   | 2   | Comment réinitialiser le champ de recherche libre ? Il n’y a rien pour le faire.   | Content Cell   |
+| OPEN   | 2   | La carte s’affiche correctement lorsqu’on arrive sur la page de recherche mais plus correctement dès qu’on lance une recherche.   | Content Cell   |
+| OPEN   | 2   | La validation dans le module d’édition ne donne pas les mêmes résultats dans PROD et dans DEV pour une même MD : EX dans PROD : UUID : ba80c083-bde2-4eb9-b076-da660b0063fa Titre : Itinéraires pédestres - poteaux indicateurs SI on édite et valide cette MD, pas d’erreur bloquante. J’ai exporté cette MD de PROD en iso19139.che et fait un import dans DEV avec un nouveau UUID et dans TestGroup : Dans DEV : UUID : f240aa0b-f81a-4490-abe7-03092055ea8e Titre : Itinéraires pédestres - poteaux indicateurs. Lors de la validation, il y a des erreurs « schematron-rules-inspire-strict » et « Règles INSPIRE » (plus URL). Il faudrait reprendre les mêmes règles de validation qu’il y avait dans V3.10 (détaillées et multilingues !). Toujours pas ... Du reste cette MD aussi ne s’affiche pas correctement lors de la recherche par UUID dans la V4 ...   | hut: can we access, test and update the validation rules? i.e. there is the plan to update BGDI-validation ([METADATA_SB-36] Automatic validation of BGDI Template - JIRA swisstopo.)   |
 | OPEN   | 2   | Content Cell   | Content Cell   |
 | OPEN   | 2   | Content Cell   | Content Cell   |
 | OPEN   | 2   | Content Cell   | Content Cell   |
