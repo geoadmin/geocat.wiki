@@ -9,8 +9,8 @@
 | EN COURS | 2   | Taille du logo du partenaire de la MD affichée   | Si .png taille ok   |
 | OPEN   | 2   | Lors de l’affichage des MD, pas de nom du propriétaire de la MD lorsqu’on est connecté « Admin »   | Content Cell   |
 | EN COURS | 2   | Mettre les logos en face des catalogues dans la liste accessible depuis la recherche. La majorité des logos ne sont pas les bons ... egs, remarque en interne pour le team geocat: Est-ce qu'il est vraiment necessaire qu'on a une vingtaine de logos "suisse", un pour chaque Bundesamt. Est-ce qu'on ne pourrait pas utiliser le même logo pour tous les Bundesämter?   | Hut: Easy enough for us to do (I replaced most of them)   |
-| OPEN   | 2   | Content Cell   | Content Cell   |
-| OPEN   | 2   | Content Cell   | Content Cell   |
+| OPEN   | 2   | Lors de l'affichage des MD sur plusieurs pages, il serait utile que l'on puisse passer aux pages suivantes sans avoir à remonter en haut de page (quel que soit le mode d'affichage [grid ou liste]).   | Content Cell   |
+| OPEN   | 2   | Sur la page d’accueil, sous « Nouveautés » et « Les plus vues » il n’y a aucune information qui apparaissent. IMAGE?  | Seems to be dependent on the MDs (often with no snapshots…) Maybe it would be better to have the basic list view as a default here? IMAGE?   |
 | OPEN   | 2   | Content Cell   | Content Cell   |
 | OPEN   | 2   | Content Cell   | Content Cell   |
 | OPEN   | 2   | Content Cell   | Content Cell   |
