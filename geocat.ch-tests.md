@@ -1,4 +1,4 @@
-| First Header   | Second Header  | Third Header   | Fourth Header  | Fifth Header   | Sixth Header   |
+| Date   | Qui  | Statut   | Priorité  | Description du problème   | Description de la solution   |
 | -------------- | -------------- |--------------- | -------------- |--------------- | -------------- |
 | Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   |
 | Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   | Content Cell   |
