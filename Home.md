@@ -15,6 +15,3 @@
 ## Stats
 
 * Kibana: https://logs.bgdi.ch/kibana/#/dashboard/file/logstash.json
-
-## Tests
-* *geocat.ch V4* : https://github.com/geoadmin/geocat/wiki/geocat.ch-tests
