@@ -10,7 +10,7 @@
 * *int* : http://tc-geocat.int.bgdi.ch/geonetwork/
 * *prod* : http://tc-geocat-new.prod.bgdi.ch/geonetwork/
 
-[Note sur les déploiements](https://github.com/camptocamp/geocat/wiki/Deploys)
+[Note sur les déploiements](https://github.com/camptocamp/geocat/branches)
 
 ## Stats
 
