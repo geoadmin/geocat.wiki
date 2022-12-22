@@ -1,3 +1,4 @@
+Important changes for the end users due to the migration of geocat.ch from the geonetwork version 3.x to 4.x.
 # Links:
 **API**
 | V3.10   | V4.2 |
