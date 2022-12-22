@@ -33,6 +33,7 @@ This request doesn't exist anymore in the version 4. Please, use the REST API.
 | V3.10   | V4.2 |
 | ----------- | ----------- |
 | ```https://www.geocat.ch/geonetwork/srv/{lang}/md.format.html?uuid={uuid}&xsl={formatter_id}```| ```https://geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/{formatter_id}?language={lang}```| 
+<br/>
 
 ### Search Endpoint (formerly Q)
 The former Q search endpoint doesn't exist anymore with the version 4. It has been replaced by an ElasticSearch Search API.
@@ -43,6 +44,7 @@ The former Q search endpoint doesn't exist anymore with the version 4. It has be
 * The new ES search API is a POST request.
 * ES documentation : https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html
 * Test the API : https://www.geocat.ch/geonetwork/doc/api/index.html#/search/search
+<br/>
 
 ### CSW GetRecords Parameters
 * The parameter `resultType` cannot take the value `results_with_summary` anymore. Use `results` instead.
