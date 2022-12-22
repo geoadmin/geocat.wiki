@@ -1,12 +1,12 @@
 # Links:
 
-## Permalink
+### Permalink
 V3.10: https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}
 
 **V 4.2 (new):**    
     https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}
 
-## XSL-Formatter
+### XSL-Formatter
 V3.10: https://www.geocat.ch/geonetwork/srv/{lang}/md.format.html?uuid={uuid}&xsl={formatter_id}
 
 **V 4.2 (new):**   
