@@ -1,13 +1,25 @@
 # Links:
+**API**
+| V3.10   | V4.2 |
+| ----------- | ----------- |
+| ```https://www.geocat.ch/geonetwork/srv/api/0.1/records/{uuid} ```| ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid} ```|   
+
+**csw-endpoint**
+| V3.10   | V4.2 |
+| ----------- | ----------- |
+| ```https://www.geocat.ch/geonetwork/srv/fre/csw-{ORG-Name}```| ```https://www.geocat.ch/geonetwork/{ORG-Name}/ger/csw)```|       
+
 
 **Permalink**
-V3.10: https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}
+| V3.10   | V4.2 |
+| ----------- | ----------- |
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}```| ```https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}```  |     
 
-**V 4.2 (new):**    
-    https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}
 
 **XSL-Formatter**
-V3.10: https://www.geocat.ch/geonetwork/srv/{lang}/md.format.html?uuid={uuid}&xsl={formatter_id}
+| V3.10   | V4.2 |
+| ----------- | ----------- |
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/md.format.html?uuid={uuid}&xsl={formatter_id}```| ```https://geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/{formatter_id}?language={lang}```| 
 
-**V 4.2 (new):**   
-    https://geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/{formatter_id}?language={lang}
+
+    
