@@ -1,30 +1,47 @@
 Important changes for the end users due to the migration of geocat.ch from the geonetwork version 3.x to 4.x.
-# Links:
-**API**
+### URL Changes
+
+**REST API**
+
+All request's endpoint with a `0.1` have been replaced by a shorter URL without the ~~0.1~~
 | V3.10   | V4.2 |
 | ----------- | ----------- |
-|```https://www.geocat.ch/geonetwork/srv/api/0.1/records/{uuid} ``` | ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid} ```|   
+|```https://www.geocat.ch/geonetwork/srv/api/0.1/* ``` | ```https://www.geocat.ch/geonetwork/srv/api/* ```|
+---
 
-**csw-endpoint**
+**CSW endpoints for portal**
 | V3.10   | V4.2 |
 | ----------- | ----------- |
-| ```https://www.geocat.ch/geonetwork/srv/fre/csw-{ORG-Name}```| ```https://www.geocat.ch/geonetwork/{ORG-Name}/ger/csw)```|       
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/csw-{ORG-Name}```| ```https://www.geocat.ch/geonetwork/{ORG-Name}/{lang}/csw```|     
+---
 
-**xml.metadata.get**
+**Request xml.metadata.get**
+
+This request doesn't exist anymore in the version 4. Please, use the REST API.
 | V3.10   | V4.2 |
 | ----------- | ----------- |
-| ```https://www.geocat.ch/geonetwork/srv/ger/xml.metadata.get?uuid={uuid} ```| ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/xml ```|   
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/xml.metadata.get?uuid={uuid} ```| ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/xml ```|   
+---
 
-**Permalink**
+**Metadata permalink**
 | V3.10   | V4.2 |
 | ----------- | ----------- |
-| ```https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}```| ```https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}```  |     
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}```| ```https://www.geocat.ch/geonetwork/srv/{lang}/catalog.search#/metadata/{uuid}```  |     
+---
 
-
-**XSL-Formatter**
+**Metadata permalink with custom XSL-Formatter**
 | V3.10   | V4.2 |
 | ----------- | ----------- |
 | ```https://www.geocat.ch/geonetwork/srv/{lang}/md.format.html?uuid={uuid}&xsl={formatter_id}```| ```https://geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/{formatter_id}?language={lang}```| 
 
+### Search Endpoint (formerly Q)
+The former Q search endpoint doesn't exist anymore with the version 4. It has been replaced by a ElasticSearch Search API.
+| V3.10   | V4.2 |
+| ----------- | ----------- |
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/q```| ```https://www.geocat.ch/geonetwork/srv/api/search/records/_search```  |
+
+* The new ES search API is a POST request.
+* ES documentation : https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html
+* Test the API : https://www.geocat.ch/geonetwork/doc/api/index.html#/search/search
 
     
