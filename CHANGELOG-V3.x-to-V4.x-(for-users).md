@@ -2,7 +2,7 @@
 **API**
 | V3.10   | V4.2 |
 | ----------- | ----------- |
-| ```https://www.geocat.ch/geonetwork/srv/api/0.1/records/{uuid} ```| ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid} ```|   
+|```https://www.geocat.ch/geonetwork/srv/api/0.1/records/{uuid} ``` | ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid} ```|   
 
 **csw-endpoint**
 | V3.10   | V4.2 |
