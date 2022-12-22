@@ -35,7 +35,7 @@ This request doesn't exist anymore in the version 4. Please, use the REST API.
 | ```https://www.geocat.ch/geonetwork/srv/{lang}/md.format.html?uuid={uuid}&xsl={formatter_id}```| ```https://geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/{formatter_id}?language={lang}```| 
 
 ### Search Endpoint (formerly Q)
-The former Q search endpoint doesn't exist anymore with the version 4. It has been replaced by a ElasticSearch Search API.
+The former Q search endpoint doesn't exist anymore with the version 4. It has been replaced by an ElasticSearch Search API.
 | V3.10   | V4.2 |
 | ----------- | ----------- |
 | ```https://www.geocat.ch/geonetwork/srv/{lang}/q```| ```https://www.geocat.ch/geonetwork/srv/api/search/records/_search```  |
@@ -44,4 +44,6 @@ The former Q search endpoint doesn't exist anymore with the version 4. It has be
 * ES documentation : https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html
 * Test the API : https://www.geocat.ch/geonetwork/doc/api/index.html#/search/search
 
-    
+### CSW GetRecords Parameters
+* The parameter `resultType` cannot take the value `results_with_summary` anymore. Use `results` instead.
+* In the filter, the parameter `PropertyName` cannot take the value `any` anymore. Use `AnyText` instead.
