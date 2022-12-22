@@ -9,6 +9,10 @@
 | ----------- | ----------- |
 | ```https://www.geocat.ch/geonetwork/srv/fre/csw-{ORG-Name}```| ```https://www.geocat.ch/geonetwork/{ORG-Name}/ger/csw)```|       
 
+**xml.metadata.get**
+| V3.10   | V4.2 |
+| ----------- | ----------- |
+| ```https://www.geocat.ch/geonetwork/srv/ger/xml.metadata.get?uuid={uuid} ```| ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/xml ```|   
 
 **Permalink**
 | V3.10   | V4.2 |
