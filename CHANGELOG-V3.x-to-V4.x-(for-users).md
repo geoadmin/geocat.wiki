@@ -23,6 +23,14 @@ This request doesn't exist anymore in the version 4. Please, use the REST API.
 | ```https://www.geocat.ch/geonetwork/srv/{lang}/xml.metadata.get?uuid={uuid} ```| ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/xml ```|   
 ---
 
+**Request gm03.xml**
+
+This request doesn't exist anymore in the version 4. Please, use the REST API.
+| V3.10   | V4.2 |
+| ----------- | ----------- |
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/gm03.xml?uuid={uuid} ```| ```https://www.geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/gm03 ```|   
+---
+
 **Metadata permalink**
 | V3.10   | V4.2 |
 | ----------- | ----------- |
