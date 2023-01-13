@@ -37,10 +37,11 @@ This request doesn't exist anymore in the version 4. Please, use the REST API.
 | ```https://www.geocat.ch/geonetwork/srv/{lang}/md.viewer#/full_view/{uuid}```| ```https://www.geocat.ch/geonetwork/srv/{lang}/catalog.search#/metadata/{uuid}```  |     
 ---
 
-**Metadata permalink with custom XSL-Formatter**
+**Metadata permalink with custom XSL-Formatter (html/pdf)**
 | V3.10   | V4.2 |
 | ----------- | ----------- |
 | ```https://www.geocat.ch/geonetwork/srv/{lang}/md.format.html?uuid={uuid}&xsl={formatter_id}```| ```https://geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/{formatter_id}?language={lang}```| 
+| ```https://www.geocat.ch/geonetwork/srv/{lang}/md.format.pdf?uuid={uuid}&xsl={formatter_id}```| ```https://geocat.ch/geonetwork/srv/api/records/{uuid}/formatters/{formatter_id}?language={lang}&output=pdf```|
 <br/>
 
 ### Search Endpoint (formerly Q)
