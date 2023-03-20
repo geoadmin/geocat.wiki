@@ -7,7 +7,7 @@
 
 * *dev* : https://geocat-dev.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 * *mgdi-dev* : https://tc-geocatmgdi.dev.bgdi.ch/geonetwork/
-* *int* : http://tc-geocat.int.bgdi.ch/geonetwork/
+* *int* : https://geocat-int.dev.bgdi.ch/geonetwork/srv/fre/catalog.search#/home
 * *prod* : http://tc-geocat-new.prod.bgdi.ch/geonetwork/
 
 [Note sur les déploiements](https://github.com/camptocamp/geocat/branches)
