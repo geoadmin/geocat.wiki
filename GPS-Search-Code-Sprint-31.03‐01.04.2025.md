@@ -35,16 +35,16 @@
 * Limits of current searches on each platform.
 ### Afternoon:
 * Workshops in sub-groups:
-* * Harmonisation of data and metadata models.
-* * Definition of research priorities (which fields are essential?).
-* * Proposal of target architecture (API, engine, federation, interface).
+  * Harmonisation of data and metadata models.
+  * Definition of research priorities (which fields are essential?).
+  * Proposal of target architecture (API, engine, federation, interface).
 * Pooling (sharing of results).
 ## 🗓️ Day 2 — Prototyping and technical development
 ### Morning:
-*Formation of 2-3 teams according to the following areas:
- *⚙️ Back-end (API federation / ElasticSearch interconnection / GeoNetwork).
- *🎨 Front-end (search interface and results display).
- *🧠 Common metadata model (mapping between systems).
+* Formation of 2-3 teams according to the following areas:
+  * ⚙️ Back-end (API federation / ElasticSearch interconnection / GeoNetwork).
+  * 🎨 Front-end (search interface and results display).
+  * 🧠 Common metadata model (mapping between systems).
 ### Afternoon:
 * Rapid development sprint.
 * Inter-team tests (e.g. the interface already uses the federated API).
