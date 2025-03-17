@@ -54,3 +54,12 @@
 * Quick documentation: what works, what remains to be done.
 * Formal presentation to sponsors and decision-makers.
 * Post-sprint action plan (roadmap, project team, next deliverables).
+# 📊 5. Expected sprint results
+Résultat | Description
+-- | --
+Search API prototype | An API that queries at least two platforms (e.g. geo.admin + geocat).
+UI prototype | A functional search form with some visible results.
+Metadata mapping document | Cross-tabulation of the main fields (from each platform to a common model).
+Target technical architecture | Validated technical diagram with flows and interactions between systems.
+Roadmap next steps | List of post-sprint projects (what remains to be done).
+
